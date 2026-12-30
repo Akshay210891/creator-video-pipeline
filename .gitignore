@@ -1,0 +1,39 @@
+# Local user config & secrets
+config.json
+.env
+.env.*
+*.pem
+*.key
+*token*.json
+*credentials*.json
+*secret*.json
+
+# 3-folder working media (keep directory placeholders + example script)
+reference/*
+!reference/.gitkeep
+input/*
+!input/.gitkeep
+!input/script.example.txt
+export/*
+!export/.gitkeep
+
+# Build artifacts & hook audit strips
+build/
+scratch/
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.mp3
+*.wav
+*_hook_strip.png
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

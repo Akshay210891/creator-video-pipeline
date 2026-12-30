@@ -1,0 +1,6 @@
+# Core hook checkers (script_checker.py, hook_scorer.py, title.py):
+# ZERO Python package dependencies required (pure Python 3.9+ stdlib + system FFmpeg).
+
+# Optional packages for full end-to-end rendering in pipeline/style_script.py:
+edge-tts>=6.1.0
+openai-whisper>=20231117

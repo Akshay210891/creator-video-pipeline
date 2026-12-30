@@ -1,0 +1,40 @@
+{
+  "brand_name": "MyChannel",
+  "brand_tts_spelling": "My Channel",
+  "brand_handle": "@mychannel",
+  "script_checker": {
+    "words_per_second_estimate": 2.3,
+    "ideal_min_words": 45,
+    "ideal_max_words": 64,
+    "warn_min_words": 38,
+    "warn_max_words": 72,
+    "max_avg_words_per_sentence": 17,
+    "max_sentence_words": 26,
+    "safety_triggers_in_hook": [
+      "gun", "guns", "bullet", "bullets", "kill", "killed", "killing",
+      "massacre", "murder", "murdered", "blood", "bloody", "dead",
+      "revenge", "bomb", "bombs", "execute", "executed", "execution"
+    ],
+    "tts_pronunciation_risks": [
+      "goosebumps", "epitome", "quixotic", "bourgeois", "hyperbole", "draught"
+    ],
+    "banned_signoff_regex": "comment below[\\s—,-]+and follow my\\s*channel\\.?$"
+  },
+  "hook_scorer": {
+    "ship_min_score": 75,
+    "warn_min_score": 60,
+    "black_frame_luma_threshold": 12.0,
+    "audio_onset_ideal_ms": 100,
+    "beat2_max_cut_sec": 3.8,
+    "analysis_duration_sec": 6.6,
+    "panel_times_sec": [0.0, 0.8, 1.6, 2.4, 3.2]
+  },
+  "voices": {
+    "default_en": "en-US-ChristopherNeural",
+    "default_guide": "en-US-AriaNeural",
+    "default_uk": "en-GB-RyanNeural",
+    "default_in": "en-IN-PrabhatNeural",
+    "default_rate": "+4%",
+    "default_pitch": "-2Hz"
+  }
+}
